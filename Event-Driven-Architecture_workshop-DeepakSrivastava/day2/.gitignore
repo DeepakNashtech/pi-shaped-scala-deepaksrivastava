@@ -1,0 +1,33 @@
+# Maven target and build files
+/target/
+/out/
+/build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Kafka data (if mounted locally)
+kafka-logs/
+zookeeper/
+
+# Docker
+*.pid
+*.seed

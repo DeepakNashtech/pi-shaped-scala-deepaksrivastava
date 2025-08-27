@@ -1,0 +1,19 @@
+Core Concepts
+
+1. What is the publish-subscribe model in Kafka?
+Kafka uses a publish-subscribe model where producers publish messages to topics, and consumers subscribe to those topics to receive messages. Producers and consumers are decoupled.
+
+2. How does Kafka ensure message durability?
+Kafka writes data to disk and replicates it across multiple brokers. Acks settings (`acks=all`) ensure producers wait until data is replicated before confirming.
+
+3. What is the role of a Kafka topic and partition?
+- Topic: A category where records are stored and published.
+- Partition: Splits a topic for parallelism, scalability, and ordering guarantees within a partition.
+
+4. What happens if a consumer fails while processing a message?
+Kafka tracks offsets per consumer group. If a consumer fails, another consumer in the group can resume from the last committed offset.
+
+5. Kafka vs RabbitMQ/MQTT
+- Kafka: Distributed, high-throughput, durable, good for event streaming.
+- RabbitMQ: Message broker with complex routing, good for task queues.
+- MQTT: Lightweight pub-sub, designed for IoT and constrained devices.
